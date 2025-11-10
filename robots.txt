@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://run-2kn.pages.dev/sitemap.xml
